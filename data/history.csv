@@ -139,3 +139,7 @@ date,repo,stars,forks,open_issues_and_prs
 2026-11-28,fastapi/fastapi,104969,10405,56
 2026-11-28,pallets/flask,75181,17297,4
 2026-11-28,python/cpython,78326,36482,9381
+2026-11-29,astral-sh/ruff,51574,2841,2386
+2026-11-29,fastapi/fastapi,105071,10440,48
+2026-11-29,pallets/flask,75284,17306,4
+2026-11-29,python/cpython,78421,36473,9379
