@@ -1,13 +1,13 @@
 # Open Source Radar — último snapshot
 
-**Fecha de observación (UTC): 2026-11-29** · Origen: [API pública de GitHub](https://docs.github.com/rest/repos/repos#get-a-repository).
+**Fecha de observación (UTC): 2026-11-30** · Origen: [API pública de GitHub](https://docs.github.com/rest/repos/repos#get-a-repository).
 
 | Repositorio | Estrellas | Variación vs. snapshot anterior | Forks | Issues + PRs abiertos |
 | --- | ---: | ---: | ---: | ---: |
-| [python/cpython](https://github.com/python/cpython) | 78,421 | +95 | 36,473 | 9,379 |
-| [pallets/flask](https://github.com/pallets/flask) | 75,284 | +103 | 17,306 | 4 |
-| [fastapi/fastapi](https://github.com/fastapi/fastapi) | 105,071 | +102 | 10,440 | 48 |
-| [astral-sh/ruff](https://github.com/astral-sh/ruff) | 51,574 | +103 | 2,841 | 2,386 |
+| [python/cpython](https://github.com/python/cpython) | 78,477 | +56 | 36,489 | 9,380 |
+| [pallets/flask](https://github.com/pallets/flask) | 75,316 | +32 | 17,316 | 4 |
+| [fastapi/fastapi](https://github.com/fastapi/fastapi) | 105,117 | +46 | 10,415 | 47 |
+| [astral-sh/ruff](https://github.com/astral-sh/ruff) | 51,610 | +36 | 2,831 | 2,324 |
 
 > Actualización generada **automáticamente** por GitHub Actions. No representa trabajo manual diario.
 
