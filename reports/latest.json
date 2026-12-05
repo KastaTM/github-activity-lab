@@ -1,31 +1,31 @@
 {
-  "date_utc": "2026-12-04",
+  "date_utc": "2026-12-05",
   "source": "https://api.github.com/repos/{owner}/{repo}",
   "automated": true,
   "repositories": [
     {
       "repo": "python/cpython",
-      "stars": 78266,
-      "forks": 36513,
-      "open_issues_and_prs": 9405
+      "stars": 77957,
+      "forks": 36515,
+      "open_issues_and_prs": 9411
     },
     {
       "repo": "pallets/flask",
-      "stars": 75068,
-      "forks": 17336,
+      "stars": 74730,
+      "forks": 17338,
       "open_issues_and_prs": 4
     },
     {
       "repo": "fastapi/fastapi",
-      "stars": 105250,
-      "forks": 10412,
+      "stars": 105264,
+      "forks": 10418,
       "open_issues_and_prs": 44
     },
     {
       "repo": "astral-sh/ruff",
-      "stars": 51790,
-      "forks": 2851,
-      "open_issues_and_prs": 2351
+      "stars": 51829,
+      "forks": 2858,
+      "open_issues_and_prs": 2354
     }
   ]
 }
