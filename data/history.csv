@@ -223,3 +223,7 @@ date,repo,stars,forks,open_issues_and_prs
 2026-12-22,fastapi/fastapi,105653,10361,44
 2026-12-22,pallets/flask,73704,17391,4
 2026-12-22,python/cpython,76934,36128,9140
+2026-12-23,astral-sh/ruff,52159,2849,2367
+2026-12-23,fastapi/fastapi,105681,10363,42
+2026-12-23,pallets/flask,73729,17393,4
+2026-12-23,python/cpython,76949,36139,9151
