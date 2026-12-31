@@ -1,41 +1,41 @@
 {
-  "date_utc": "2026-12-30",
+  "date_utc": "2026-12-31",
   "automated": true,
   "repositories": [
     {
       "repo": "python/cpython",
-      "previous_date_utc": "2026-12-29",
+      "previous_date_utc": "2026-12-30",
       "changes": {
-        "stars": 3,
-        "forks": 11,
-        "open_issues_and_prs": 0
+        "stars": 22,
+        "forks": 13,
+        "open_issues_and_prs": 51
       }
     },
     {
       "repo": "pallets/flask",
-      "previous_date_utc": "2026-12-29",
+      "previous_date_utc": "2026-12-30",
       "changes": {
-        "stars": 6,
-        "forks": -4,
-        "open_issues_and_prs": 0
+        "stars": 32,
+        "forks": 3,
+        "open_issues_and_prs": 1
       }
     },
     {
       "repo": "fastapi/fastapi",
-      "previous_date_utc": "2026-12-29",
+      "previous_date_utc": "2026-12-30",
       "changes": {
-        "stars": 33,
-        "forks": -5,
-        "open_issues_and_prs": -1
+        "stars": 36,
+        "forks": 5,
+        "open_issues_and_prs": 1
       }
     },
     {
       "repo": "astral-sh/ruff",
-      "previous_date_utc": "2026-12-29",
+      "previous_date_utc": "2026-12-30",
       "changes": {
-        "stars": 22,
-        "forks": -6,
-        "open_issues_and_prs": 11
+        "stars": 26,
+        "forks": 7,
+        "open_issues_and_prs": 9
       }
     }
   ]
